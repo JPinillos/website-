@@ -29,9 +29,6 @@ title: "Research"
 <li>UCI–UCLA–USC Workshop on Urban and Real Estate Economics, November 2026 (selected for presentation, unable to attend)</li>
 <li>Second Mexico City Urban Economics Workshop, Banco de México</li>
 <li>Southern California Graduate Conference in Applied Economics (SOCAE), UC Santa Barbara — Best Paper of the Conference (Macro Track)</li>
-</ul>
-<h4>Upcoming</h4>
-<ul>
 <li>Latin American Urban Economics Network (LAUrban), CAF Montevideo</li>
 </ul>
 </details>
