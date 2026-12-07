@@ -22,14 +22,14 @@ title: "Research"
 <h4>2026</h4>
 <ul>
 <li>CEGA Research Retreat, UC Berkeley</li>
-<li>Development Economics Seminar, USC</li>
 <li>Urban Economics Association Meeting, Federal Reserve Bank of Chicago</li>
-<li>Economics Seminar, Universidad ICESI, Colombia</li>
-<li>AREUEA International Conference, Universidad EAFIT, Medellín</li>
-<li>UCI–UCLA–USC Workshop on Urban and Real Estate Economics, November 2026 (selected for presentation, unable to attend)</li>
+<li>Latin American Urban Economics Network (LAUrban), CAF Montevideo</li>
 <li>Second Mexico City Urban Economics Workshop, Banco de México</li>
 <li>Southern California Graduate Conference in Applied Economics (SOCAE), UC Santa Barbara — Best Paper of the Conference (Macro Track)</li>
-<li>Latin American Urban Economics Network (LAUrban), CAF Montevideo</li>
+<li>Development Economics Seminar, USC</li>
+<li>AREUEA International Conference, Universidad EAFIT, Medellín</li>
+<li>Economics Seminar, Universidad ICESI, Colombia</li>
+<li>UCI–UCLA–USC Workshop on Urban and Real Estate Economics, November 2026 (selected for presentation, unable to attend)</li>
 </ul>
 </details>
 
