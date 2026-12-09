@@ -8,7 +8,7 @@ title: "Research"
 
 ### Long-Term Effects of Slum Upgrading on Climate Resilience and Urban Growth
 
-<p class="paper-links-row"><a href="/files/slums_jmp.pdf?v=2026-10-24" target="_blank" rel="noopener">Paper (PDF)</a></p>
+<p class="paper-links-row"><a href="/files/slums_jmp.pdf?v=2026-12-08" target="_blank" rel="noopener">Paper (PDF)</a></p>
 <p class="paper-funding">Funding · USC Wrigley Institute · USC Lusk Center for Real Estate · USC Department of Economics</p>
 
 <div class="paper-disclosures">
